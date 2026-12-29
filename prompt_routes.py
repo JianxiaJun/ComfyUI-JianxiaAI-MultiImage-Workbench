@@ -38,7 +38,7 @@ VISION_SYSTEM = "你看图说话，详细描述画面、人物、服装、动作
 
 def _assistant():
     if not ASSISTANT_DIR.is_dir():
-        raise RuntimeError("写词需要先保留剑侠君助手插件。")
+        raise RuntimeError("写词需要先安装剑侠君AI助手插件：https://jianxiaym.com/post/128.html")
     folder = str(ASSISTANT_DIR)
     if folder not in sys.path:
         sys.path.insert(0, folder)

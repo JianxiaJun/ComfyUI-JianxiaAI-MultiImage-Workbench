@@ -35,7 +35,7 @@ https://github.com/JianxiaJun/ComfyUI-JianxiaAI-MultiImage-Workbench
 
 - 已安装、并且带有 Qwen Image 2.1 文本编码支持的 ComfyUI
 - 对应的 Qwen Image 2.1 模型和文本编码器，按你自己的 ComfyUI 环境准备
-- 自动写词还需要同级目录里的 `ComfyUI-JianxiaJun-Assistant`。本仓库不包含这个助手插件，也不保存 DeepSeek 密钥
+- 自动写词还需要剑侠君 AI 助手插件。这个助手插件没有开源，请到官网下载：https://jianxiaym.com/post/128.html 。本仓库不包含助手插件，也不保存 DeepSeek 密钥
 
 本仓库不包含模型权重、整合包、API 密钥和用户素材。
 
@@ -47,7 +47,11 @@ https://github.com/JianxiaJun/ComfyUI-JianxiaAI-MultiImage-Workbench
 ComfyUI/custom_nodes/ComfyUI-JianxiaAI-MultiImage-Workbench
 ```
 
-如果要使用自动写词，助手插件需要放在同一层：
+如果要使用自动写词，先从官网下载剑侠君 AI 助手：
+
+https://jianxiaym.com/post/128.html
+
+下载后把助手插件放到同一层：
 
 ```text
 ComfyUI/custom_nodes/ComfyUI-JianxiaJun-Assistant
@@ -120,7 +124,7 @@ The source is for personal study, research, and non-commercial use only. Commerc
 
 - ComfyUI with Qwen Image 2.1 text-encode support
 - The matching Qwen Image 2.1 model and text encoder, prepared in your own ComfyUI environment
-- Auto prompt writing also needs `ComfyUI-JianxiaJun-Assistant` in the same `custom_nodes` folder. This repository does not include that assistant plugin and does not store a DeepSeek key
+- Auto prompt writing also needs the 剑侠君 AI 助手 plugin. That assistant plugin is not open source. Download it from the official page: https://jianxiaym.com/post/128.html . This repository does not include the assistant plugin and does not store a DeepSeek key
 
 This repository does not include model weights, the full pack, API keys, or user media.
 
@@ -132,7 +136,11 @@ Copy the whole folder into ComfyUI `custom_nodes` and keep this name:
 ComfyUI/custom_nodes/ComfyUI-JianxiaAI-MultiImage-Workbench
 ```
 
-For auto prompt writing, place the assistant plugin beside it:
+For auto prompt writing, download 剑侠君 AI 助手 from the official page:
+
+https://jianxiaym.com/post/128.html
+
+Then place the assistant plugin beside this one:
 
 ```text
 ComfyUI/custom_nodes/ComfyUI-JianxiaJun-Assistant
