@@ -1,0 +1,82 @@
+.jx-pw {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+  height: 100%;
+  padding: 8px;
+  color: #e8e8e8;
+  font-family: "Microsoft YaHei", sans-serif;
+  font-size: 12px;
+  overflow: hidden;
+}
+
+.jx-pw label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.jx-pw select,
+.jx-pw textarea,
+.jx-pw button {
+  box-sizing: border-box;
+  border: 1px solid #4b5563;
+  border-radius: 6px;
+  background: #111;
+  color: inherit;
+  font: inherit;
+}
+
+.jx-pw select,
+.jx-pw button {
+  height: 28px;
+  padding: 0 8px;
+}
+
+.jx-pw textarea {
+  min-height: 96px;
+  padding: 6px 8px;
+  resize: vertical;
+}
+
+.jx-pw button {
+  cursor: pointer;
+  background: #1f2937;
+}
+
+.jx-pw button:disabled {
+  cursor: wait;
+  opacity: 0.7;
+}
+
+.jx-pw-model[hidden] {
+  display: none;
+}
+
+.jx-pw-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.jx-pw-toggle {
+  width: 52px;
+  flex: 0 0 52px;
+}
+
+.jx-pw-toggle.on {
+  background: #1e3a5f;
+  border-color: #60a5fa;
+}
+
+.jx-pw-result {
+  flex: 1;
+  min-height: 72px;
+  overflow: auto;
+  white-space: pre-wrap;
+  line-height: 1.45;
+  color: #d1d5db;
+}

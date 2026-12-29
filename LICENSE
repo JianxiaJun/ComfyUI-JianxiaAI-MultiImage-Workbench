@@ -1,0 +1,51 @@
+剑侠AI多图编辑工作台 · 个人学习使用许可
+
+版权所有 (c) 2026 剑侠君
+
+本插件源码仅供个人学习、研究与非商业使用。
+
+允许：
+1. 个人下载、查看、学习和修改本源码。
+2. 在个人设备上运行本插件，处理自己有权使用的素材。
+
+禁止：
+1. 任何商业用途，包括但不限于销售、出租、付费服务、商业项目集成、广告变现，或以此插件对外提供收费处理。
+2. 未经书面许可，将本插件或其修改版用于商业产品、商业课程或商业分发。
+3. 去除或替换“剑侠AI多图编辑工作台”“剑侠AI”“剑侠君”及相关品牌标识后，以其他名义对外提供。
+
+本许可不是 MIT 许可。MIT 许可允许商业使用，与本项目“仅供个人学习、禁止商业用途”的要求不一致，因此本仓库不采用 MIT。
+
+本插件依赖 ComfyUI 及其运行环境。ComfyUI、Qwen Image 2.1 和其他第三方组件仍分别遵循其原有许可证。本仓库不包含模型权重、API 密钥或用户素材。
+
+本软件按现状提供，不作任何明示或暗示担保。因使用本软件产生的任何损失，作者不承担责任。
+
+如需商业授权，请通过 https://jianxiaym.com 联系作者。
+
+中英文条款内容一致。如有歧义，以中文文本为准。
+
+---
+
+剑侠AI多图编辑工作台 · Personal Study License
+
+Copyright (c) 2026 剑侠君
+
+The source code of this plugin is provided for personal study, research, and non-commercial use only.
+
+You may:
+1. Download, read, study, and modify this source code for personal use.
+2. Run this plugin on your own device and process media that you have the right to use.
+
+You may not:
+1. Use this plugin for any commercial purpose, including but not limited to sale, rental, paid services, integration into a commercial project, advertising monetization, or offering paid processing with this plugin.
+2. Use this plugin or a modified version in a commercial product, commercial course, or commercial distribution without written permission.
+3. Remove or replace the names “剑侠AI多图编辑工作台”, “剑侠AI”, “剑侠君”, or related brand marks and then offer the plugin under another name.
+
+This license is not the MIT License. The MIT License allows commercial use, which conflicts with this project's requirement of personal study only and no commercial use. This repository therefore does not use MIT.
+
+This plugin depends on ComfyUI and its runtime. ComfyUI, Qwen Image 2.1, and other third-party components remain under their own licenses. This repository does not include model weights, API keys, or user media.
+
+This software is provided as is, without warranty of any kind, express or implied. The author is not liable for any loss arising from use of this software.
+
+For commercial licensing, contact the author at https://jianxiaym.com.
+
+The Chinese and English texts are intended to match. If they differ, the Chinese text controls.
